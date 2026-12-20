@@ -74,6 +74,7 @@
 - [Microsoft Remote Desktop](https://apps.apple.com/us/app/microsoft-remote-desktop/id1295203466?mt=12) - 远程控制 Windows 电脑桌面
 - [Sublime Text](https://www.sublimetext.com/) - 文本编辑软件
 - [Ethernet Status](https://apps.apple.com/us/app/ethernet-status/id1186187538?mt=12) - 免费的，可以查看以太网连接状态的工具
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Alfred Workflows
 
